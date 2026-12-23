@@ -1,0 +1,21 @@
+# AI dip bot settings. Edit the numbers, save, and the next run uses them.
+# These are starting values for a PAPER account, not investment advice.
+
+enabled: true            # false = the bot checks in but never buys
+
+max_total: 60000         # most it will ever spend across everything below ($)
+cash_floor: 40000        # it never lets cash drop below this ($)
+days_between_buys: 20    # trading days to wait before buying the same ticker again
+
+# dip_percent: how far below its 1-year high (highest daily close) before buying
+# buy:         dollars per purchase
+# max:         most it will ever spend on this ticker ($)
+watchlist:
+  SOXQ: {dip_percent: 30, buy: 5000, max: 25000}   # broad chip fund
+  DTCR: {dip_percent: 15, buy: 3000, max: 15000}   # data-center owners
+  GRID: {dip_percent: 15, buy: 2000, max: 10000}   # power grid equipment
+  # Optional single companies. Put a # in front of a line to switch it off.
+  NVDA: {dip_percent: 35, buy: 500, max: 2500}     # AI chips
+  TSM:  {dip_percent: 35, buy: 500, max: 2500}     # chip manufacturing
+  ASML: {dip_percent: 35, buy: 500, max: 2500}     # chipmaking machines
+  VRT:  {dip_percent: 35, buy: 500, max: 2500}     # power and cooling
